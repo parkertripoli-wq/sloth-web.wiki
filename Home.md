@@ -26,7 +26,7 @@ Steps
 
 
 
-Download and run the installer as admininstartor (also install [this verson of python](https://www.python.org/ftp/python/3.13.7/python-3.13.7-amd64.exe)) : [Instaler.bat](https://github.com/parkertripoli-wq/sloth-web/blob/main/installer.bat)
+Download and run the installer as admininstartor: [Instaler.bat](https://github.com/parkertripoli-wq/sloth-web/blob/main/installer.bat)
 
 
 
