@@ -13,3 +13,7 @@ Dependencies Fail: Check internet connection and run python -m ensurepip --upgra
 
 
 Shortcuts Not Working: Run the installer as Administrator or recreate manually using the bwsr.py path.
+
+
+
+you can also report ishuses here: [https://github.com/parkertripoli-wq/sloth-web/issues/new/choose](https://github.com/parkertripoli-wq/sloth-web/issues/new/choose)
