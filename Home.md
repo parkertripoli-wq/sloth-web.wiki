@@ -26,7 +26,7 @@ Steps
 
 
 
-Download and run the installer: install.bat.
+Download and run the installer as admininstartor: install.bat.
 
 
 
