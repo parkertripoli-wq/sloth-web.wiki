@@ -2,13 +2,11 @@
 
 `**Welcome to the Sloth web WIKI**`
 
-Overview
+# Overview
 
 Sloth Web Browser is a lightweight, customizable web browser built with Python and PyQt5. It includes features like ad blocking, tab management, and bookmarking, designed for a simple yet effective browsing experience.
 
-Installation
-
-Requirements
+# Installation Requirements
 
 
 
@@ -40,9 +38,7 @@ The script will create a bwsr folder, download sloth_web.ico and bwsr.py, and in
 
 Shortcuts will be created on your Desktop and Start Menu.
 
-Usage
-
-Launching
+#Usage Launching
 
 
 
@@ -78,7 +74,7 @@ Download Manager: Track and manage downloads.
 
 Theme Switching: Toggle between dark and light themes in settings.
 
-Keyboard Shortcuts
+# Keyboard Shortcuts
 
 
 
@@ -98,7 +94,7 @@ Ctrl+B: Add Bookmark
 
 Ctrl+Shift+B: Show Bookmarks
 
-Troubleshooting
+# Troubleshooting
 
 
 
