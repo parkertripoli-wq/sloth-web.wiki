@@ -17,3 +17,7 @@ Shortcuts Not Working: Run the installer as Administrator or recreate manually u
 
 
 you can also report ishuses here: [https://github.com/parkertripoli-wq/sloth-web/issues/new/choose](https://github.com/parkertripoli-wq/sloth-web/issues/new/choose)
+
+# Not updating:
+
+folow this tutorial: [https://www.youtube.com/watch?v=Va6GO31Touc](https://www.youtube.com/watch?v=Va6GO31Touc)
