@@ -1,18 +1,24 @@
-Troubleshooting
+#Troubleshooting
 
 
 
 
 
-Python Not Found: Ensure Python 3.13.7 is installed and added to PATH. Re-run the installer with admininstartor if needed.
+#Python Not Found: 
+
+Ensure Python 3.13.7 is installed and added to PATH. Re-run the installer with admininstartor if needed.
 
 
 
-Dependencies Fail: Check internet connection and run python -m ensurepip --upgrade followed by python -m pip install --upgrade pip.
+#Dependencies Fail: 
+
+Check internet connection and run python -m ensurepip --upgrade followed by python -m pip install --upgrade pip.
 
 
 
-Shortcuts Not Working: Run the installer as Administrator or recreate manually using the bwsr.py path.
+#Shortcuts Not Working:
+
+ Run the installer as Administrator or recreate manually using the bwsr.py path.
 
 
 
