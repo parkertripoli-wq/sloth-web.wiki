@@ -26,5 +26,4 @@ you can also report ishuses here: [https://github.com/parkertripoli-wq/sloth-web
 
 # Not updating:
 
-folow this tutorial: [https://www.youtube.com/watch?v=Va6GO31Touc](https://www.youtube.com/watch?v=Va6GO31Touc)
-(you may not have local dick c maby local disk and then somthing elce)
+folow this tutorial: [video](https://youtu.be/jAGZSXCP_3Y)
