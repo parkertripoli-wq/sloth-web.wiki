@@ -38,7 +38,7 @@ The script will create a bwsr folder, download sloth_web.ico and bwsr.py, and in
 
 Shortcuts will be created on your Desktop and Start Menu.
 
-# Usage Launching
+# Launching
 
 
 
@@ -50,7 +50,7 @@ Double-click the "Sloth Web Browser" shortcut on your Desktop or Start Menu.
 
 Or, open a Command Prompt in the bwsr folder and run python bwsr.py.
 
-Features
+# Features
 
 
 
