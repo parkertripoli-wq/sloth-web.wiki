@@ -110,9 +110,11 @@ Dependencies Fail: Check internet connection and run python -m ensurepip --upgra
 
 Shortcuts Not Working: Run the installer as Administrator or recreate manually using the bwsr.py path.
 
-Not updating:
+# Not updating:
 
-folow this tutorial: [video](https://youtu.be/jAGZSXCP_3Y)
+folow this tutorial:
+
+[![Watch the video](https://i.ibb.co/4RFwzFGr/Screenshot-2025-09-20-124257.png)](https://youtu.be/jAGZSXCP_3Y)
 
 
 # Contributing
