@@ -38,7 +38,7 @@ The script will create a bwsr folder, download sloth_web.ico and bwsr.py, and in
 
 Shortcuts will be created on your Desktop and Start Menu.
 
-#Usage Launching
+# Usage Launching
 
 
 
