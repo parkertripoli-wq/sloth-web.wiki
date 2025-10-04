@@ -146,22 +146,6 @@ Place the downloaded .js file in the extensions folder within your Sloth Web ins
 Restart Sloth Web to load the extension.
 
 
-## Contributing Extensions
-
-
-
-
-
-Create a JavaScript file with your extension logic.
-
-
-
-Upload it to the extension site using the upload form.
-
-
-
-Your extension will be reviewed and added to the active list.
-
 Note: Old extensions may be archived or deleted periodically to keep the repository size under 1 GB.
 
 # forking/remixing
