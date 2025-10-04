@@ -121,6 +121,59 @@ folow this tutorial:
 
 Sloth Web is open for contributions! Visit the GitHub repository at https://github.com/parkertripoli-wq/sloth-web to report issues or submit improvements.
 
+# Extensions
+
+Sloth Web supports extensions for enhanced functionality, such as advanced ad blocking or custom themes. Extensions are JavaScript files that are injected into web pages.
+
+How to Install Extensions
+
+
+
+
+
+Visit the Sloth Web Extension Site: https://parkertripoli-wq.github.io/.
+
+
+
+Browse active extensions and download the .js file.
+
+
+
+Place the downloaded .js file in the extensions folder within your Sloth Web installation directory (e.g., C:\bwsr\extensions).
+
+
+
+Restart Sloth Web to load the extension.
+
+Available Extensions
+
+
+
+
+
+Ad Blocker Enhancer (v2): Enhances the built-in ad blocker with additional rules.
+
+
+
+Dark Theme (v1): Adds a custom dark theme to Sloth Web.
+
+Contributing Extensions
+
+
+
+
+
+Create a JavaScript file with your extension logic.
+
+
+
+Upload it to the extension site using the upload form.
+
+
+
+Your extension will be reviewed and added to the active list.
+
+Note: Old extensions may be archived or deleted periodically to keep the repository size under 1 GB.
 
 # forking/remixing
 
