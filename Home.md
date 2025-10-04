@@ -125,7 +125,7 @@ Sloth Web is open for contributions! Visit the GitHub repository at https://gith
 
 Sloth Web supports extensions for enhanced functionality, such as advanced ad blocking or custom themes. Extensions are JavaScript files that are injected into web pages.
 
-How to Install Extensions
+## How to Install Extensions
 
 
 
@@ -139,23 +139,12 @@ Browse active extensions and download the .js file.
 
 
 
-Place the downloaded .js file in the extensions folder within your Sloth Web installation directory (e.g., C:\bwsr\extensions).
+Place the downloaded .js file in the extensions folder within your Sloth Web installation directory (e.g., C:\bwsr\extensions). If it does not exist create it.
 
 
 
 Restart Sloth Web to load the extension.
 
-Available Extensions
-
-
-
-
-
-Ad Blocker Enhancer (v2): Enhances the built-in ad blocker with additional rules.
-
-
-
-Dark Theme (v1): Adds a custom dark theme to Sloth Web.
 
 Contributing Extensions
 
