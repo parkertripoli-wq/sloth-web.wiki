@@ -146,7 +146,7 @@ Place the downloaded .js file in the extensions folder within your Sloth Web ins
 Restart Sloth Web to load the extension.
 
 
-Contributing Extensions
+## Contributing Extensions
 
 
 
