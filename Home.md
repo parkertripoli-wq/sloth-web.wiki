@@ -12,7 +12,6 @@ Sloth Web Browser is a lightweight, customizable web browser built with Python a
 
 
 
-Windows 10 or later
 
 
 
