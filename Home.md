@@ -2,6 +2,8 @@
 
 `**Welcome to the Sloth web WIKI**`
 
+## offical easy to navigate site at [Sloth Web Site](https://parkertrip.github.io/slothweb/)
+
 # Overview
 
 Sloth Web Browser is a lightweight, customizable web browser built with Python and PyQt5. It includes features like ad blocking, tab management, and bookmarking, designed for a simple yet effective browsing experience.
