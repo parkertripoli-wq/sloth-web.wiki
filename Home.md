@@ -25,7 +25,7 @@ Steps
 
 
 
-Download and run the installer as admininstartor: [Instaler.bat](https://github.com/parkertripoli-wq/sloth-web/blob/main/installer.bat)
+Download and run the installer as admininstartor: [Instaler](https://parkertrip.github.io/slothweb/download/)
 
 
 
