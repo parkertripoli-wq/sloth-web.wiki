@@ -3,6 +3,8 @@
 > `**INPORTANT LINKS**`
 ***
 
+### [Our Website!](https://parkertrip.github.io/slothweb/)
+
 ### [SLOTH WEB LOGO](https://raw.githubusercontent.com/parkertripoli-wq/sloth-web/refs/heads/main/sloth_web.ico)
 
 ### [Sloth web file](https://github.com/parkertripoli-wq/sloth-web/blob/main/bwsr.py)
