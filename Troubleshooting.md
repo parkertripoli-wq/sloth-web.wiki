@@ -22,7 +22,7 @@ Check internet connection and run python -m ensurepip --upgrade followed by pyth
 
 
 
-you can also report ishuses here: [https://github.com/parkertripoli-wq/sloth-web/issues/new/choose](https://github.com/parkertripoli-wq/sloth-web/issues/new/choose)
+you can also report issuses here: [https://github.com/parkertripoli-wq/sloth-web/issues/new/choose](https://github.com/parkertripoli-wq/sloth-web/issues/new/choose)
 
 # Not updating:
 
